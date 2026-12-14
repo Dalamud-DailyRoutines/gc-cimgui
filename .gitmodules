@@ -1,4 +1,4 @@
 [submodule "imgui"]
 	path = imgui
-	url = https://github.com/goatcorp/gc-imgui.git
-	branch = master
+	url = https://github.com/Dalamud-DailyRoutines/gc-imgui.git
+	branch = 1.88-enhanced-abifix
